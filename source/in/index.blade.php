@@ -177,68 +177,31 @@ A valid ticket is required for entry. If you don't have one, please note that we
 		</div>
 	</div>
 </section>
-<!--
 <section id="partners" class="mx-auto py-5 col-lg-11">
 		<div class="row mt-4">
 		    <div class="h1 mx-5 mont-700">Community partners</div>
 	    </div>
 	    <div class="row px-5 mx-auto">
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/ac.png" class="w-75">
+		        <img src="/assets/images/partners/tac.png" class="w-75">
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/cncgp.png" class="w-75">
+		        <img src="/assets/images/partners/gql.png" class="w-75">
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/docker.png" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/eugp.png" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/foss.svg" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/gdg.png" class="w-75">
-		    </div>
-            <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-                <img src="/assets/images/partners/gdgcp.png" class="w-75">
-            </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/gdgp.png" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/ke.svg" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/lc.svg" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/np.png" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/pac.png" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/pcp.jpg" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/pd.jpeg" class="w-75">
-		    </div>
-		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/pdc.png" class="w-75">
+		        <img src="/assets/images/partners/buildory.png" class="w-75">
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
 		        <img src="/assets/images/partners/rh.jpg" class="w-75">
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/sas.png" class="w-75">
+		        <img src="/assets/images/partners/srdb.png" class="w-75">
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/tac.png" class="w-75">
+		        <img src="/assets/images/partners/tb.png" class="w-75">
 		    </div>
 	    </div>
-</section>-->
+</section>
 
 <section id="news" class="mx-auto py-5 col-lg-11">
 		<div class="row mt-4">
