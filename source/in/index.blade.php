@@ -215,6 +215,15 @@ A valid ticket is required for entry. If you don't have one, please note that we
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
 		        <img src="/assets/images/partners/kpn.png" class="w-75">
 		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+		        <img src="/assets/images/partners/dc.png" class="w-75">
+		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+		        <img src="/assets/images/partners/mr.jpg" class="w-75">
+		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+		        <img src="/assets/images/partners/ld.png" class="w-75">
+		    </div>
 	    </div>
 </section>
 
