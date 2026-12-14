@@ -39,6 +39,9 @@
                 <li class="nav-item active px-3">
                     <a href="#topics" class="nav-link local">Topics</a>
                 </li>
+                <li class="nav-item active px-3">
+					<a href="#partners" class="nav-link local">Partners</a>
+				</li>
 				<li class="nav-item active px-3">
 					<a href="#news" class="nav-link local">News</a>
 				</li>
@@ -80,14 +83,14 @@
 			<div class="heading-text mont-700 h4">
 				<i class="fa fa-map-marker"></i> MIT World Peace University (MIT WPU), Pune
 			</div>
-			<div class="heading-text pt-5 mt-2">
+			<!--<div class="heading-text pt-5 mt-2">
                 <a href="https://pretalx.devconf.info/devconf-in-2027/cfp" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">CALL FOR PROPOSALS</a>
             </div>
-            <!--<div class="heading-text mt-2">
+            <div class="heading-text mt-2">
                 <a href="https://photos.app.goo.gl/me2XZqLYQ3LGKgTDA" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">2025 PHOTOS</a>
             </div>-->
             <div class="heading-text mont-400 h5 pb-2 pb-lg-2">
-                 Submit your proposals by November 8, 2026.
+                 Registrations opens soon.
             </div>
            
 		</div>
@@ -183,46 +186,94 @@ A valid ticket is required for entry. If you don't have one, please note that we
 	    </div>
 	    <div class="row px-5 mx-auto">
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/tac.png" class="w-75">
+		        <a href="https://chat.whatsapp.com/EumQJzpf1kz8P9w3ZnI7le" target="_blank">
+		           <img src="/assets/images/partners/tac.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/gql.png" class="w-75">
+                <a href="http://linkedin.com/company/graphql-foundation" target="_blank">
+		           <img src="/assets/images/partners/gql.png" class="w-75">
+	           </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/buildory.png" class="w-75">
+    		    <a href="https://buildory.online" target="_blank">
+    		        <img src="/assets/images/partners/buildory.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/rh.jpg" class="w-75">
+                <a href="https://chat.whatsapp.com/Bc9xIAVdXAh8KLiyZjqEvO" target="_blank">
+    		        <img src="/assets/images/partners/rh.jpg" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/srdb.png" class="w-75">
+                <a href="https://www.meetup.com/surrealdb-hyderabad/" target="_blank">
+    		        <img src="/assets/images/partners/srdb.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/tb.png" class="w-75">
+                <a href="https://www.linkedin.com/company/techbeatly/" target="_blank">
+    		        <img src="/assets/images/partners/tb.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/io.png" class="w-75">
+                <a href="http://inferenceops.io" target="_blank">
+    		        <img src="/assets/images/partners/io.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/gd.png" class="w-75">
+                <a href="https://www.linkedin.com/company/gamedoora/" target="_blank">
+    		        <img src="/assets/images/partners/gd.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/osw.png" class="w-75">
+                <a href="https://chat.whatsapp.com/EazGR2r9TChE7a1rLzBxV8?mode=gi_t" target="_blank">
+    		        <img src="/assets/images/partners/osw.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/thm.png" class="w-75">
+                <a href="https://tr.ee/CZmfPak7v6" target="_blank">
+    		        <img src="/assets/images/partners/thm.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/kpn.png" class="w-75">
+                <a href="https://www.linkedin.com/company/kotlin-user-group-pune/" target="_blank">
+    		        <img src="/assets/images/partners/kpn.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/dc.png" class="w-75">
+                <a href="https://www.linkedin.com/company/ethereum-foundation/" target="_blank">
+    		        <img src="/assets/images/partners/dc.png" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/mr.jpg" class="w-75">
+                <a href="https://chat.whatsapp.com/JLeiV0pLNky7350iznfD8B" target="_blank">
+    		        <img src="/assets/images/partners/mr.jpg" class="w-75">
+		        </a>
 		    </div>
 		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
-		        <img src="/assets/images/partners/ld.png" class="w-75">
+                <a href="https://chat.whatsapp.com/IbVw7nTgNSB4xr9WrobDFn" target="_blank">
+    		        <img src="/assets/images/partners/ld.png" class="w-75">
+		        </a>
+		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+                <a href="https://www.linkedin.com/company/agentic-ai-foundation/" target="_blank">
+    		        <img src="/assets/images/partners/aaf.jpg" class="w-75">
+		        </a>
+		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+                <a href="https://in.linkedin.com/company/docker-community-pune" target="_blank">
+    		        <img src="/assets/images/partners/dcp.png" class="w-75">
+		        </a>
+		    </div>
+		    <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+                <a href="https://in.linkedin.com/company/cncg-pune" target="_blank">
+    		        <img src="/assets/images/partners/cnc.png" class="w-75">
+		        </a>
+		    </div>		    
+            <div class="col-lg-2 col-6 px-3 mx-auto align-content-center text-center">
+                <a href="https://kcdpune.com/" target="_blank">
+    		        <img src="/assets/images/partners/kdc.png" class="w-75">
+		        </a>
 		    </div>
 	    </div>
 </section>
