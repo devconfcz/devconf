@@ -54,30 +54,19 @@
 
 <section class="mx-auto mb-5">
 
-		<script type="text/javascript" src="https://pretalx.devconf.info/devconf-in-2026/widgets/schedule.js"></script>
-        <pretalx-schedule event-url="https://pretalx.devconf.info/devconf-in-2026/" locale="en" format="grid" style="--pretalx-clr-primary: #8E83E4"></pretalx-schedule>
-		<noscript>
-		<div class="pretalx-widget">
-			<div class="pretalx-widget-info-message">
-				JavaScript is disabled in your browser. To access our schedule without JavaScript,
-				please <a target="_blank" href="https://pretalx.devconf.info/devconf-in-2026/schedule/">click here</a>.
-			</div>
-		</div>
-		</noscript>
+	<script type="text/javascript" src="https://pretalx.devconf.info/devconf-in-2027/widgets/schedule.js"></script>
+	<pretalx-schedule event-url="https://pretalx.devconf.info/devconf-in-2027/" locale="en" format="grid" style="--pretalx-clr-primary: #8e83e4"></pretalx-schedule>
+        <noscript>
+           <div class="pretalx-widget">
+                <div class="pretalx-widget-info-message">
+                    JavaScript is disabled in your browser. To access our schedule without JavaScript,
+                    please <a target="_blank" href="https://pretalx.devconf.info/devconf-in-2027/schedule/">click here</a>.
+                </div>
+            </div>
+        </noscript>
 
 </section>
 
-<script>
-
-    $(document).ready(function() {
-        // matchHeight the contents of each .card-pf and then the .card-pf itself
-        $(".row > [class*='col'] > .card .card-title").matchHeight({property: 'min-height'});
-        $(".row > [class*='col'] > .card > .card-body").matchHeight({property: 'min-height'});
-        $(".row > [class*='col'] > .card > .card-footer").matchHeight({property: 'min-height'});
-        $(".row > [class*='col'] > .card").matchHeight({property: 'min-height'});
-
-    });
-</script>
 
 @endsection
 

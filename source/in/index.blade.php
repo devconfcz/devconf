@@ -33,9 +33,9 @@
 				<li class="nav-item active px-3">
 					<a href="#about" class="nav-link local">About</a>
 				</li>
-				<!--<li class="nav-item active px-3">
+                <li class="nav-item active px-3">
                     <a href="#registration" class="nav-link local">Registration</a>
-                </li>-->
+                </li>
                 <li class="nav-item active px-3">
                     <a href="#topics" class="nav-link local">Topics</a>
                 </li>
@@ -50,10 +50,10 @@
 				</li>
 				<!--<li class="nav-item active px-3">
 					<a href="#hotels" class="nav-link local">Hotels</a>
-				</li>
+				</li>-->
     			<li class="nav-item active px-3">
 					<a href="/in/schedule" class="nav-link local">Schedule</a>
-				</li>-->
+				</li>
 				<li class="nav-item active px-3">
 					<a href="/coc" class="nav-link local" target="_blank">Policies</a>
 				</li>
@@ -83,15 +83,15 @@
 			<div class="heading-text mont-700 h4">
 				<i class="fa fa-map-marker"></i> MIT World Peace University (MIT WPU), Pune
 			</div>
-			<!--<div class="heading-text pt-5 mt-2">
-                <a href="https://pretalx.devconf.info/devconf-in-2027/cfp" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">CALL FOR PROPOSALS</a>
+            <div class="heading-text pt-5 mt-2">
+                <a href="/in/schedule" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">SCHEDULE</a>
             </div>
             <div class="heading-text mt-2">
-                <a href="https://photos.app.goo.gl/me2XZqLYQ3LGKgTDA" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">2025 PHOTOS</a>
-            </div>-->
-            <div class="heading-text mont-400 h5 pb-2 pb-lg-2">
-                 Registrations opens soon.
+                <a href="#registration" target="_blank" class="nav-link local border p-3 h2 mont-700" style="border-width: 3px !important;">FREE REGISTRATION</a>
             </div>
+            <!--<div class="heading-text mont-400 h5 pb-2 pb-lg-2">
+                 Registrations opens soon.
+            </div>-->
            
 		</div>
 	</div>
@@ -117,27 +117,27 @@
 		</div>
 	</div>
 </section>
-<!--<section id="registration" class="mx-auto col-lg-11">
+<section id="registration" class="mx-auto col-lg-11">
     <div class="mt-4 py-5">
     	<h1 class="mont-700 underline pb-4">Registration</h1>
-        <div class="os-400">
+        <!--<div class="os-400">
             Regular tickets are sold out. If a spot opens up while you are on the waitlist, you’ll have 24 hours to redeem your invite via email.<br><br>
 
 A valid ticket is required for entry. If you don't have one, please note that we may release at-the-door tickets on the day of the event depending on venue capacity. We will announce availability on social media. Please do not arrive before 10:30 AM to allow us time to assess attendance.
-        </div>
-        <link rel="stylesheet" type="text/css" href="https://pretix.eu/devconf/devconfin2026/widget/v2.css">
-        <script type="text/javascript" src="https://pretix.eu/widget/v2.en.js" async></script>
+        </div>-->
+        <link rel="stylesheet" type="text/css" href="https://pretix.eu/devconf/devconf-in-2027/widget/v2.css" crossorigin>
+        <script type="text/javascript" src="https://pretix.eu/widget/v2.en.js" async crossorigin></script>
 
-        <div class="pretix-widget-compat" event="https://pretix.eu/devconf/devconfin2026/" single-item-select="button"></div>
-        <noscript>
-           <div class="pretix-widget">
-               <div class="pretix-widget-info-message">
-                    JavaScript is disabled in your browser. To access our ticket shop without JavaScript, please <a target="_blank" rel="noopener" href="https://pretix.eu/devconf/devconfin2026/">click here</a>.
-                </div>
-           </div>
-        </noscript> 
+        <pretix-widget event="https://pretix.eu/devconf/devconf-in-2027/"></pretix-widget>
+<noscript>
+   <div class="pretix-widget">
+        <div class="pretix-widget-info-message">
+            JavaScript is disabled in your browser. To access our ticket shop without JavaScript, please <a target="_blank" rel="noopener" href="https://pretix.eu/devconf/devconf-in-2027/">click here</a>.
+        </div>
     </div>
-</section>-->
+</noscript>
+    </div>
+</section>
 <section id="topics" class="mx-auto col-lg-11">	
 	<div class="row">
 		<div class="h1 mx-5 mont-700">Topics</div>
